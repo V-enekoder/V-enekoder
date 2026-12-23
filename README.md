@@ -14,7 +14,7 @@ Ciudad Guayana, Venezuela · [LinkedIn](https://www.linkedin.com/in/victor-astud
 
 I build production business applications end to end: **Laravel/PHP** APIs, **Vue 3 / React / TypeScript** interfaces and **Node.js** services, plus the **AWS** infrastructure and **CI/CD** pipelines that ship them.
 
-At [Avante Bureau Shipping](https://github.com/V-enekoder) I design, build and operate the internal platform: **10+ production systems** (logistics, procurement, document management, occupational health, IT service desk), a reusable AWS platform (OpenTofu + Ansible) that onboards a new app in under 45 minutes, and a dev → QA → production GitHub Actions pipeline across 8 repositories with fail-closed gates and automatic rollback.
+At Avante Bureau Shipping I design, build and operate the internal platform: **10+ production systems** (logistics, procurement, document management, occupational health, IT service desk), a reusable AWS platform (OpenTofu + Ansible) that onboards a new app in under 45 minutes, and a dev → QA → production GitHub Actions pipeline across 8 repositories with fail-closed gates and automatic rollback.
 
 Also: **ISO/IEC 27001:2022**, **ISO 9001:2026**, **Lean Six Sigma Green Belt** and **Software Testing / QA** certified.
 
